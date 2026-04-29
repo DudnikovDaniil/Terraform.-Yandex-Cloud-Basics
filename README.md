@@ -6,14 +6,21 @@
 
 ##  Содержание
 
-| **1** | Создание ВМ, SSH, curl, скриншоты | [Перейти](#задание-1) |
-| **2** | Замена хардкода на переменные `vm_web_*` | [Перейти](#задание-2) |
-| **3** | Вторая ВМ `netology-develop-platform-db` в зоне B | [Перейти](#задание-3) |
-| **4** | Outputs: instance_name, external_ip, fqdn | [Перейти](#задание-4) |
-| **5** | Локальные переменные (locals) для имён ВМ | [Перейти](#задание-5) |
-| **6** | Map-переменная `vms_resources` | [Перейти](#задание-6) |
-| **7*** | Terraform console: работа со списками и картами | [Перейти](#задание-7) |
-| **8*** | Переменная `test` (list, map, list) | [Перейти](#задание-8) |
+| **1** | Создание ВМ, SSH, curl, скриншоты  [Перейти](#задание-1)
+
+| **2** | Замена хардкода на переменные `vm_web_*`  [Перейти](#задание-2) 
+
+| **3** | Вторая ВМ `netology-develop-platform-db` в зоне B  [Перейти](#задание-3) 
+
+| **4** | Outputs: instance_name, external_ip, fqdn  [Перейти](#задание-4) 
+
+| **5** | Локальные переменные (locals) для имён ВМ  [Перейти](#задание-5) 
+
+| **6** | Map-переменная `vms_resources`  [Перейти](#задание-6) 
+
+| **7*** | Terraform console: работа со списками и картами  [Перейти](#задание-7) 
+
+| **8*** | Переменная `test` (list, map, list)  [Перейти](#задание-8) 
 
 ---
 
@@ -70,7 +77,7 @@ curl ifconfig.me
 
 **Результат:**
 
-![две ВМ в облаке](screenshots/screenshot-04-task3-two-vms.png)
+![две ВМ в облаке](screenshots/screenshot-03-task3-two-vms.png)
 
 **Ссылки на код:**
 - [main.tf](main.tf) — ресурсы ВМ
@@ -88,7 +95,7 @@ terraform output
 
 **Результат:**
 
-![terraform output](screenshots/screenshot-05-task4-terraform-output.png)
+![terraform output](screenshots/screenshot-04-task4-terraform-output.png)
 
 **Ссылка на код:** [outputs.tf](outputs.tf)
 
@@ -102,7 +109,7 @@ terraform output
 - `netology-develop-platform-web-ru-central1-a`
 - `netology-develop-platform-db-ru-central1-b`
 
-![имена ВМ с зонами](screenshots/screenshot-06-task5-locals-names.png)
+![имена ВМ с зонами](screenshots/screenshot-05-task5-locals-names.png)
 
 **Ссылка на код:** [locals.tf](locals.tf)
 
@@ -114,7 +121,7 @@ terraform output
 
 **Проверка:** `terraform plan` не показывает изменений.
 
-![terraform plan map variables](screenshots/screenshot-07-task6-map-variables.png)
+![terraform plan map variables](screenshots/screenshot-06-task6-map-variables.png)
 
 **Ссылки на код:**
 - [main.tf](main.tf) — использование map-переменных
@@ -137,7 +144,7 @@ terraform output
 
 **Скриншот:**
 
-![terraform console](screenshots/screenshot-08-task7-terraform-console.png)
+![terraform console](screenshots/screenshot-07-task7-terraform-console.png)
 
 **Ссылка на код:** [console.tf](console.tf)
 
@@ -155,7 +162,7 @@ var.test[0]["dev1"][0]
 
 **Скриншот:**
 
-![terraform console test](screenshots/screenshot-09-task8-terraform-console-test.png)
+![terraform console test](screenshots/screenshot-08-task8-terraform-console-test.png)
 
 **Ссылки на код:**
 - [variables.tf](variables.tf) — объявление переменной `test`
@@ -173,19 +180,8 @@ terraform destroy -auto-approve
 
 ---
 
-##  Структура репозитория
+![Структура папки проекта](screenshots/screenshot-09-repo-structure.png)
 
-terraform-yc/
-├── main.tf                 # Основной код (VPC, подсети, ВМ)
-├── variables.tf            # Объявление переменных
-├── terraform.tfvars.example # Пример файла с переменными (без секретов)
-├── outputs.tf              # Вывод IP и FQDN ВМ
-├── locals.tf               # Локальные переменные для имен ВМ
-├── console.tf              # Данные для terraform console
-├── vms_platform.tf         # Переменные для ВМ
-├── .gitignore              # Исключение секретов
-├── screenshots/            # Папка со скриншотами (9 файлов)
-└── README.md               # Этот файл
 
 ### Какие файлы НЕ попадают в git (через .gitignore)
 
