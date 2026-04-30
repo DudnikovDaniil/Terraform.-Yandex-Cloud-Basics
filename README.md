@@ -67,8 +67,6 @@ curl ifconfig.me
 
 **Ссылки на код:**
 - [variables.tf](variables.tf) — объявление переменных
-- [terraform.tfvars.example](terraform.tfvars.example) — пример значений переменных (реальный файл с секретами исключён через .gitignore)
-
 ---
 
 ## Задание 3
@@ -166,8 +164,6 @@ var.test[0]["dev1"][0]
 
 **Ссылки на код:**
 - [variables.tf](variables.tf) — объявление переменной `test`
-- [terraform.tfvars.example](terraform.tfvars.example) — пример значения переменной (реальный файл с секретами исключён)
-
 ---
 
 ## Удаление ресурсов
